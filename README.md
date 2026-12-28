@@ -11,6 +11,18 @@ Solange das Headset draußen ist, steht der Akkustand in Prozent links in der Ta
 
 Der Status wird direkt per USB von der Station gelesen, G HUB ist nicht nötig. Antwortet die Station nicht (kommt nach einem PC-Neustart vor), wird ihr USB-Anschluss automatisch neu verbunden.
 
+## Installieren
+
+[`A50-Ladestation-Setup.exe`](https://github.com/tomalf1985/a50-ladestation/releases/latest/download/A50-Ladestation-Setup.exe) herunterladen und starten, die beiden Audiogeräte auswählen und auf **Installieren** klicken. Node.js wird dafür nicht gebraucht. Entfernen geht über die Windows-Einstellungen unter „Installierte Apps“.
+
+Die Datei ist nicht signiert, deshalb kann Windows beim ersten Start warnen. Selbst bauen (Ergebnis in `dist`):
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\setup\build.ps1
+```
+
+Der Rest dieser Anleitung beschreibt die Skript-Version ohne Installer.
+
 ## Voraussetzungen
 
 - Windows 11
